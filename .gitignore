@@ -1,0 +1,18 @@
+# Virtual Environments
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# MLflow
+mlruns/
+mlflow.db
+
+# Data (Handled by DVC)
+data/
+*.csv
+
+# Secrets/Local settings
+.env
